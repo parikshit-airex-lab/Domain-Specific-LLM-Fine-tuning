@@ -1,0 +1,44 @@
+# Settings for src/evaluate_setups.py
+
+seed: 42
+
+# Generation (greedy).
+max_new_tokens: 256
+batch_size: 8
+
+# Load the base model in 4-bit for ALL four setups, so the only difference
+# between Base and SFT is the LoRA adapter (which was trained on the 4-bit
+# model). Quantisation settings are read from configs/finetune.yaml.
+load_in_4bit: true
+
+# RAG: number of retrieved chunks. The embedding model is the row marked
+# best in results/embed_compare.csv (written by embed_compare.py).
+rag_k: 4
+
+setups: [base, base_rag, sft, sft_rag]
+
+# Numeric comparison tolerance (relative) for exact match / hallucination.
+rel_tol: 1.0e-6
+
+# An answer containing any of these phrases (case-insensitive) counts as an
+# abstention, which is never a hallucination.
+abstain_phrases:
+  - "don't know"
+  - "do not know"
+  - "not know"
+  - "does not contain"
+  - "doesn't contain"
+  - "does not provide"
+  - "doesn't provide"
+  - "not provided"
+  - "not mentioned"
+  - "not specified"
+  - "no information"
+  - "cannot answer"
+  - "can't answer"
+  - "cannot determine"
+  - "unable to"
+  - "not available"
+  - "need more information"
+  - "need more context"
+  - "not sure"

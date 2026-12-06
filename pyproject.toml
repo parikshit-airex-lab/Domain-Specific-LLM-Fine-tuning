@@ -1,0 +1,20 @@
+# Package metadata only. Dependencies live in requirements.txt.
+# `uv pip install -e .` makes src/rag_annotated.py importable as
+# `import rag_annotated` from any directory. The numbered scripts in src/ are
+# run directly and are deliberately not part of the package.
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "domain-specific-llm-fine-tuning"
+version = "0.1.0"
+description = "Domain-specific LLM fine-tuning: parameter-efficient SFT of Qwen2.5 on GF180MCU semiconductor design rules, compared with RAG"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["rag_annotated"]

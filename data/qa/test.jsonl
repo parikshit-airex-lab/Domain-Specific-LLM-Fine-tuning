@@ -1,0 +1,3 @@
+{"question": "Section 2.0 Scope: Which layers are covered by the layout rules in this document?", "answer": "The document covers rules from the COMP layer to the Passivation layer and scribe line layout.", "source_chunk_id": "drm_02:text:0"}
+{"question": "Section 2.0 Scope: What must a design do before data submission according to the Design Rules definition?", "answer": "Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008), the design must pass all DRC tests.", "source_chunk_id": "drm_02:text:0"}
+{"question": "Section 2.0 Scope: Where can the terminology used in GlobalFoundries design rule specifications be found?", "answer": "The terminology is defined in document YI-000-XX010.", "source_chunk_id": "drm_02:text:0"}

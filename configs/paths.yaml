@@ -1,0 +1,26 @@
+# Shared paths, relative to the project root (gf180-assist/).
+# Every script reads this file, so moving a folder means editing one line here.
+
+# --- source documents (extract.py)
+repo_url: https://github.com/google/gf180mcu-pdk.git
+repo_dir: data/raw/gf180mcu-pdk
+sparse_paths: [docs]
+design_manual_dir: data/raw/gf180mcu-pdk/docs/physical_verification/design_manual
+
+# --- cleaned chunks (extract -> make_qa, embed_compare, evaluate_setups)
+chunks: data/processed/chunks.jsonl
+
+# --- QA dataset (make_qa -> embed_compare, finetune, evaluate_setups)
+qa_progress: data/qa/qa_progress.jsonl   # one line per processed chunk; lets make_qa resume
+train: data/qa/train.jsonl
+test: data/qa/test.jsonl
+test_review: data/qa/test_review.csv
+
+# --- results
+embed_compare: results/embed_compare.csv   # embed_compare writes; evaluate_setups reads the row marked best
+eval_outputs: results/eval_outputs.jsonl
+eval_summary: results/eval_summary.csv
+
+# --- fine-tuning (finetune -> evaluate_setups)
+checkpoint_dir: checkpoints/qwen2.5-1.5b-gf180      # intermediate Trainer checkpoints
+adapter_dir: checkpoints/qwen2.5-1.5b-gf180/adapter  # final LoRA adapter only

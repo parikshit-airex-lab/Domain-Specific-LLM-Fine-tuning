@@ -1,0 +1,48 @@
+# Runtime dependencies for gf180-assist.
+#
+# The project environment is `gf180_venv/` in the repo root, managed with `uv`:
+#     uv venv gf180_venv --python /usr/bin/python3 && source gf180_venv/bin/activate
+#     uv pip install -r requirements.txt && uv pip install -e .
+#
+# Lower bounds = the features the code uses. Upper bounds only on the
+# fast-moving fine-tuning stack, where a new major version can rename APIs.
+# Last verified together: torch 2.14.1, transformers 5.20.1, peft 0.21.2,
+# trl 1.16.0, bitsandbytes 0.50.2, accelerate 1.15.0, datasets 5.1.0,
+# sentence-transformers 6.1.0, groq 1.7.0.
+
+# --- Deep learning / models ---
+# GPU tensors, bf16 compute. The default PyPI wheel on Linux bundles its own
+# CUDA runtime (no system toolkit needed).
+torch>=2.4
+# Qwen2.5 model + tokenizer chat template. >=5 because the code uses
+# `dtype=` and passes the warmup ratio as a float `warmup_steps`
+# (on 4.x that float would silently mean "0.03 steps" = no warmup).
+transformers>=5.0,<6
+# Device placement helpers used by transformers / Trainer.
+accelerate>=1.0
+
+# --- Fine-tuning (QLoRA) ---
+# LoraConfig, prepare_model_for_kbit_training, PeftModel.disable_adapter().
+peft>=0.13,<1
+# SFTTrainer / SFTConfig with max_length, completion_only_loss and
+# conversational prompt/completion datasets.
+trl>=0.20,<2
+# 4-bit NF4 quantisation of the base model.
+bitsandbytes>=0.43
+# Dataset.from_list for the training set.
+datasets>=2.20
+
+# --- Retrieval ---
+# Embedding models (MiniLM, BGE-small, E5-small) for rag_annotated.build_index.
+sentence-transformers>=3.0
+
+# --- QA generation ---
+# Groq API client: models.list(), chat completions with JSON mode.
+groq>=0.11
+
+# --- Metrics / data ---
+# ROUGE-L F1.
+rouge-score>=0.1.2
+pandas>=2.0
+numpy>=1.26
+pyyaml>=6.0

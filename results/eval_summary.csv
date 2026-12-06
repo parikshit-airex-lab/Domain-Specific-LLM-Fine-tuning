@@ -1,0 +1,5 @@
+setup,n_questions,n_numeric,exact_match,rougeL_f1,hallucination_rate,abstain_rate
+base,3,2,0.0,0.055779636597697836,1.0,0.0
+base_rag,3,2,1.0,0.40380925964449993,0.0,0.0
+sft,3,2,0.0,0.13467928385605174,0.6666666666666666,0.0
+sft_rag,3,2,1.0,0.5369049221519272,0.0,0.0

@@ -1,0 +1,19 @@
+# environments and caches
+.venv*
+gf180_venv/
+.hf_cache/
+__pycache__/
+*.egg-info/
+
+# sparse-cloned upstream docs (re-created by src/extract.py)
+data/raw/
+
+# training artefacts
+checkpoints/
+outputs/
+
+# secrets (API keys)
+.env
+
+# run logs
+logs/

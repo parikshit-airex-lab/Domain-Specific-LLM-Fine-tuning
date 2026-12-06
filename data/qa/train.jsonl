@@ -1,0 +1,5 @@
+{"question": "What is the feature size (technology node) mentioned in Section 1.0 Purpose?", "answer": "The technology node is 0.18 μm.", "source_chunk_id": "drm_01:text:0"}
+{"question": "Which supply voltage options are specified for the dual‑gate MCU processes in Section 1.0 Purpose?", "answer": "The processes support 3.3 V and either 5 V or 6 V supply voltages.", "source_chunk_id": "drm_01:text:0"}
+{"question": "What is the main purpose of the document described in Section 1.0 Purpose?", "answer": "It provides topological layout rules to generate masks for the 0.18 μm dual‑gate MCU technology.", "source_chunk_id": "drm_01:text:0"}
+{"question": "According to Section 2.0 Scope, are the Design Guidelines implemented in DRC runsets?", "answer": "No, the guidelines are not implemented in DRC runsets.", "source_chunk_id": "drm_02:text:1"}
+{"question": "In Section 2.0 Scope, what does the asterisk (*) in PID denote?", "answer": "The asterisk (*) in PID denotes any numeric number for metal layer options.", "source_chunk_id": "drm_02:text:1"}

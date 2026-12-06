@@ -1,0 +1,37 @@
+# Settings for src/make_qa.py
+
+# Groq model used to write the QA pairs. The script checks it against
+# client.models.list() and stops (printing the available ids) if it is gone.
+# llama-3.3-70b-versatile is no longer offered on Groq (checked 2026-10-19);
+# gpt-oss-120b is the strongest text model currently listed.
+model: openai/gpt-oss-120b
+temperature: 0.2
+# gpt-oss is a reasoning model: its hidden "thinking" tokens count toward
+# max_tokens. With reasoning_effort: high the thinking is long, so the budget
+# is large; a reply cut off at this limit gives 0 pairs and is NOT saved
+# (make_qa.py retries that chunk on the next run).
+max_tokens: 6000
+# low / medium / high for reasoning models; null for models without reasoning.
+# high = best QA quality, but more tokens per chunk -> fewer chunks per day.
+reasoning_effort: high
+
+# QA pairs per chunk (the model is asked for this range; extras are dropped).
+min_pairs: 1
+max_pairs: 3
+
+# Rate limiting. Groq free-tier limits are per model (see console.groq.com ->
+# Settings -> Limits); typically ~30 requests/min and a daily token cap, so a
+# full run may hit the DAILY cap and need to be resumed later (just re-run;
+# finished chunks are skipped).
+sleep_between_calls: 3.0     # seconds, keeps us under the per-minute limits
+max_retries: 8               # per chunk, for rate-limit / server errors
+backoff_base: 2.0            # wait = backoff_base ** attempt seconds ...
+backoff_max: 120.0           # ... capped here (or Retry-After if Groq sends it)
+
+# Train/test split. Whole chunks go to one side, never both.
+seed: 42
+test_size: 50                # target number of test QUESTIONS (about; whole chunks)
+max_test_chunk_share: 0.5    # never put more than this share of chunks in test
+# Prefer test chunks whose answers contain a number, because the numeric
+# metrics (exact match, hallucination) only say something on those.
+test_prefer_numeric: true

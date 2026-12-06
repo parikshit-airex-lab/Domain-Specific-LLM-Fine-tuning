@@ -1,0 +1,36 @@
+# Settings for src/extract.py
+
+# .rst files to ignore (the top-level page is only a table of contents).
+skip_files: [Design_Manual.rst]
+
+# CSV tables to ignore, matched by filename prefix.
+# 01_Document_rev* is the document revision history, not design rules.
+skip_tables: [01_Document_rev]
+
+# A first-column value matching this regex is treated as a rule number
+# (e.g. DN.2a, DF.1b, MDN.5ai, DN.Note1, LVESD.3(a)); asterisks and spaces are
+# removed before matching. A table is a "rule table" when at least
+# rule_table_min_share of its non-empty first cells match.
+rule_id_regex: '^[A-Za-z][A-Za-z0-9_\-]*\.[A-Za-z0-9_.\-()]+$'
+rule_table_min_share: 0.5
+
+# Sub-rules are grouped under their base rule (DN.2a + DN.2b -> DN.2).
+# Group 1 of this regex is the base rule; ids that do not match stay as-is.
+rule_base_regex: '^(.*?\.[A-Za-z]*\d+)'
+
+# Section 3.1 of the manual: "The layout rules defined in this document are
+# expressed in microns (μm)". The CSVs carry bare numbers, so this line is
+# added to every rule chunk to make the unit explicit.
+unit_note: "All dimensions are in µm unless otherwise stated (design manual section 3.1)."
+
+# Prose is cut on paragraph boundaries into chunks of at most this many chars.
+prose_max_chars: 1500
+# Pages whose prose (without headings) is shorter than this are skipped;
+# they are just a title above a table.
+prose_min_chars: 80
+# Non-rule tables (layer maps, current-density tables, ...) are packed into
+# chunks of at most this many characters.
+table_group_chars: 1200
+
+# How many example chunks to print at the end.
+n_examples: 3

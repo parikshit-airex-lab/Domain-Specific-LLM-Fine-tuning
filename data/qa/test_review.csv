@@ -1,0 +1,40 @@
+question,answer,source_chunk_id,source_text,correct (y/n),notes
+Section 2.0 Scope: Which layers are covered by the layout rules in this document?,The document covers rules from the COMP layer to the Passivation layer and scribe line layout.,drm_02:text:0,"Section 2.0 Scope
+
+2.1 This document covers rules from COMP layer to Passivation layer and scribe line layout. The reliability section provides layout guidelines for electromigration (EM), process-induced-damage (PID), latchup rules, ESD protection and stress migration. Device parameters, device models and process flow are available in separate documents.
+
+2.2 This document also provides information on drawn layer definition, generated layer rules and mask layer numbers.
+
+2.3 The dimensions stated in this document refer to the minimum allowed geometry or the window of allowed geometry. Deviations from these rules have to be approved by GlobalFoundries.
+
+2.4 Refer to YI-000-XX010 for the terminology used in GlobalFoundries design rule specifications.
+
+2.5 Two terms used in this document have the following specific meaning:
+
+- Design Rules (“Rules” or “Layout Rules”) specify layout dimensions that meet both our Process and Electrical Parameter Specifications. As such, rules are implemented in our Design Rule Checker (DRC) runsets. Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008) procedure, the design must pass all DRC tests. Rule violations are required to complete Design Rule Waiver Request Procedure (CX-020) before design is accepted for tapeout.",,
+Section 2.0 Scope: What must a design do before data submission according to the Design Rules definition?,"Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008), the design must pass all DRC tests.",drm_02:text:0,"Section 2.0 Scope
+
+2.1 This document covers rules from COMP layer to Passivation layer and scribe line layout. The reliability section provides layout guidelines for electromigration (EM), process-induced-damage (PID), latchup rules, ESD protection and stress migration. Device parameters, device models and process flow are available in separate documents.
+
+2.2 This document also provides information on drawn layer definition, generated layer rules and mask layer numbers.
+
+2.3 The dimensions stated in this document refer to the minimum allowed geometry or the window of allowed geometry. Deviations from these rules have to be approved by GlobalFoundries.
+
+2.4 Refer to YI-000-XX010 for the terminology used in GlobalFoundries design rule specifications.
+
+2.5 Two terms used in this document have the following specific meaning:
+
+- Design Rules (“Rules” or “Layout Rules”) specify layout dimensions that meet both our Process and Electrical Parameter Specifications. As such, rules are implemented in our Design Rule Checker (DRC) runsets. Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008) procedure, the design must pass all DRC tests. Rule violations are required to complete Design Rule Waiver Request Procedure (CX-020) before design is accepted for tapeout.",,
+Section 2.0 Scope: Where can the terminology used in GlobalFoundries design rule specifications be found?,The terminology is defined in document YI-000-XX010.,drm_02:text:0,"Section 2.0 Scope
+
+2.1 This document covers rules from COMP layer to Passivation layer and scribe line layout. The reliability section provides layout guidelines for electromigration (EM), process-induced-damage (PID), latchup rules, ESD protection and stress migration. Device parameters, device models and process flow are available in separate documents.
+
+2.2 This document also provides information on drawn layer definition, generated layer rules and mask layer numbers.
+
+2.3 The dimensions stated in this document refer to the minimum allowed geometry or the window of allowed geometry. Deviations from these rules have to be approved by GlobalFoundries.
+
+2.4 Refer to YI-000-XX010 for the terminology used in GlobalFoundries design rule specifications.
+
+2.5 Two terms used in this document have the following specific meaning:
+
+- Design Rules (“Rules” or “Layout Rules”) specify layout dimensions that meet both our Process and Electrical Parameter Specifications. As such, rules are implemented in our Design Rule Checker (DRC) runsets. Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008) procedure, the design must pass all DRC tests. Rule violations are required to complete Design Rule Waiver Request Procedure (CX-020) before design is accepted for tapeout.",,

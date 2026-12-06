@@ -1,0 +1,31 @@
+# Settings for src/finetune.py (QLoRA: 4-bit base model + LoRA adapter)
+
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+seed: 42
+
+# --- 4-bit quantisation (bitsandbytes)
+load_in_4bit: true
+bnb_4bit_quant_type: nf4
+bnb_4bit_compute_dtype: bfloat16
+bnb_4bit_use_double_quant: true
+
+# --- LoRA (PEFT)
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+# --- training (TRL SFTTrainer)
+learning_rate: 2.0e-4
+num_train_epochs: 3
+per_device_train_batch_size: 8
+gradient_accumulation_steps: 2
+max_seq_length: 512          # passed to SFTConfig as max_length
+warmup_ratio: 0.03
+lr_scheduler_type: cosine
+gradient_checkpointing: true
+logging_steps: 10
+save_strategy: epoch
+save_total_limit: 2
+# Loss on the answer tokens only (the question is the prompt).
+completion_only_loss: true
