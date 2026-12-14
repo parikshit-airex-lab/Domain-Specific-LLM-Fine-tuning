@@ -17,3 +17,6 @@ outputs/
 
 # run logs
 logs/
+
+# personal notes (not for GitHub)
+Domain_Specific_LLM_Fine_Tuning_Project_Explanation.md

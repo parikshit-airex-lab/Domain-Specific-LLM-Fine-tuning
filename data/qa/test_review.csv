@@ -1,40 +1,229 @@
 question,answer,source_chunk_id,source_text,correct (y/n),notes
-Section 2.0 Scope: Which layers are covered by the layout rules in this document?,The document covers rules from the COMP layer to the Passivation layer and scribe line layout.,drm_02:text:0,"Section 2.0 Scope
+"In Section 4.4 Topological Truth Table for the 3.3V/(5V)6V Process, what MOS transistor type is listed in row (1)?",/ 10V LDNMOS,drm_04_4:08_Topological_Truth_Table15:rows16,"Section 4.4. Topological Truth Table for 3.3V/(5V)6V Process -- table ""Topological Truth Table""
+Columns: Truth Table | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process
+Truth Table: (1) MOS Transistors: / 10V LDNMOS; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0",,
+"According to Section 4.4 Topological Truth Table for the 3.3V/(5V)6V Process, what is the second value listed for the MOS transistor ""/ 10V LDNMOS""?",1,drm_04_4:08_Topological_Truth_Table15:rows16,"Section 4.4. Topological Truth Table for 3.3V/(5V)6V Process -- table ""Topological Truth Table""
+Columns: Truth Table | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process
+Truth Table: (1) MOS Transistors: / 10V LDNMOS; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0",,
+"In Section 4.4 Topological Truth Table for the 3.3V/(5V)6V Process, how many entries have the value ""X"" for the MOS transistor ""/ 10V LDNMOS""?",Four,drm_04_4:08_Topological_Truth_Table15:rows16,"Section 4.4. Topological Truth Table for 3.3V/(5V)6V Process -- table ""Topological Truth Table""
+Columns: Truth Table | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process
+Truth Table: (1) MOS Transistors: / 10V LDNMOS; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0",,
+"In Section 4.4 (Topological Truth Table) for the 3.3V/(5V)6V Process, what is the first value listed for the row labeled '(3) Diodes: / N+/LVPWELL (3.3V area)'?",X,drm_04_4:08_Topological_Truth_Table15:rows20,"Section 4.4. Topological Truth Table for 3.3V/(5V)6V Process -- table ""Topological Truth Table""
+Columns: Truth Table | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process
+Truth Table: (3) Diodes: / N+/LVPWELL (3.3V area); 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0",,
+"In Section 4.4 (Topological Truth Table) for the 3.3V/(5V)6V Process, what is the value in the seventh column for the row labeled '(3) Diodes: / N+/LVPWELL (3.3V area)'?",1,drm_04_4:08_Topological_Truth_Table15:rows20,"Section 4.4. Topological Truth Table for 3.3V/(5V)6V Process -- table ""Topological Truth Table""
+Columns: Truth Table | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process
+Truth Table: (3) Diodes: / N+/LVPWELL (3.3V area); 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0",,
+"According to Section 4.4, how many entries are marked 'X' in the row '(3) Diodes: / N+/LVPWELL (3.3V area)' of the Topological Truth Table for the 3.3V/(5V)6V Process?",6,drm_04_4:08_Topological_Truth_Table15:rows20,"Section 4.4. Topological Truth Table for 3.3V/(5V)6V Process -- table ""Topological Truth Table""
+Columns: Truth Table | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process | 3.3V/(5V)6V Process
+Truth Table: (3) Diodes: / N+/LVPWELL (3.3V area); 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 1; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: X; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0; 3.3V/(5V)6V Process: 0",,
+"In Section 7.4 Nwell, what is the purpose of the drawn Nwell layer?",It defines the Nwell for both 3.3 V and 5 V/6 V PMOS transistors.,drm_07_05:text:0,"Section 7.4 Nwell
 
-2.1 This document covers rules from COMP layer to Passivation layer and scribe line layout. The reliability section provides layout guidelines for electromigration (EM), process-induced-damage (PID), latchup rules, ESD protection and stress migration. Device parameters, device models and process flow are available in separate documents.
+This drawn layer is to define the Nwell for both 3.3V & 5V/6V PMOS transistors. For Nwell as a resistor it can only be used outside DNWELL, as by default all Nwell inside DNWELL will be shorted together through DNWELL.
 
-2.2 This document also provides information on drawn layer definition, generated layer rules and mask layer numbers.
+Note:
+* Rules not coded",,
+"According to Section 7.4 Nwell, where may Nwell be used as a resistor?","Only outside DNWELL, because Nwell inside DNWELL is shorted together through DNWELL.",drm_07_05:text:0,"Section 7.4 Nwell
 
-2.3 The dimensions stated in this document refer to the minimum allowed geometry or the window of allowed geometry. Deviations from these rules have to be approved by GlobalFoundries.
+This drawn layer is to define the Nwell for both 3.3V & 5V/6V PMOS transistors. For Nwell as a resistor it can only be used outside DNWELL, as by default all Nwell inside DNWELL will be shorted together through DNWELL.
 
-2.4 Refer to YI-000-XX010 for the terminology used in GlobalFoundries design rule specifications.
+Note:
+* Rules not coded",,
+What does Section 7.4 Nwell state about Nwell inside DNWELL?,All Nwell inside DNWELL will be shorted together through DNWELL by default.,drm_07_05:text:0,"Section 7.4 Nwell
 
-2.5 Two terms used in this document have the following specific meaning:
+This drawn layer is to define the Nwell for both 3.3V & 5V/6V PMOS transistors. For Nwell as a resistor it can only be used outside DNWELL, as by default all Nwell inside DNWELL will be shorted together through DNWELL.
 
-- Design Rules (“Rules” or “Layout Rules”) specify layout dimensions that meet both our Process and Electrical Parameter Specifications. As such, rules are implemented in our Design Rule Checker (DRC) runsets. Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008) procedure, the design must pass all DRC tests. Rule violations are required to complete Design Rule Waiver Request Procedure (CX-020) before design is accepted for tapeout.",,
-Section 2.0 Scope: What must a design do before data submission according to the Design Rules definition?,"Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008), the design must pass all DRC tests.",drm_02:text:0,"Section 2.0 Scope
+Note:
+* Rules not coded",,
+"In Section 7.8 Nplus rule NP.3a, what is the required layout spacing between Nplus (NP) and PCOMP when the PCOMP is (1) inside an Nwell or (2) outside LVPWELL but inside DNWELL?",0.16 µm.,drm_07_09:17_Nplus_44:NP.3,"Section 7.8 Nplus -- table ""Nplus RULES""
+Layer: NP = Nplus Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule NP.3a: Space to PCOMP for PCOMP: (1) Inside Nwell (2) Outside LVPWELL but inside DNWELL. LAYOUT RULE: 0.16
+Rule NP.3b: Space to PCOMP: For Inside DNWELL, inside LVPWELL: I) For PCOMP overlap by LVPWELL < 0.43μm II) For PCOMP overlap by LVPWELL >= 0.43μm. LAYOUT RULE: 0.16 0.08
+Rule NP.3c: Space to PCOMP: For Outside DNWELL: I) For PCOMP space to Nwell < 0.43μm II) For PCOMP space to Nwell >= 0.43μm. LAYOUT RULE: 0.16 0.08
+Rule NP.3d: Min/max space to a butted PCOMP. LAYOUT RULE: 0
+Rule NP.3e: Space to related PCOMP edge adjacent to a butting edge. LAYOUT RULE: 0",,
+"In Section 7.8 Nplus rule NP.3b, what are the layout spacing values for Nplus (NP) to PCOMP when the PCOMP is inside DNWELL and inside LVPWELL, for (I) LVPWELL overlap less than 0.43 µm and (II) LVPWELL overlap greater than or equal to 0.43 µm?","0.16 µm for overlap < 0.43 µm, and 0.08 µm for overlap ≥ 0.43 µm.",drm_07_09:17_Nplus_44:NP.3,"Section 7.8 Nplus -- table ""Nplus RULES""
+Layer: NP = Nplus Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule NP.3a: Space to PCOMP for PCOMP: (1) Inside Nwell (2) Outside LVPWELL but inside DNWELL. LAYOUT RULE: 0.16
+Rule NP.3b: Space to PCOMP: For Inside DNWELL, inside LVPWELL: I) For PCOMP overlap by LVPWELL < 0.43μm II) For PCOMP overlap by LVPWELL >= 0.43μm. LAYOUT RULE: 0.16 0.08
+Rule NP.3c: Space to PCOMP: For Outside DNWELL: I) For PCOMP space to Nwell < 0.43μm II) For PCOMP space to Nwell >= 0.43μm. LAYOUT RULE: 0.16 0.08
+Rule NP.3d: Min/max space to a butted PCOMP. LAYOUT RULE: 0
+Rule NP.3e: Space to related PCOMP edge adjacent to a butting edge. LAYOUT RULE: 0",,
+"In Section 7.8 Nplus rule NP.3c, what are the layout spacing values for Nplus (NP) to PCOMP when the PCOMP is outside DNWELL, for (I) PCOMP space to Nwell less than 0.43 µm and (II) PCOMP space to Nwell greater than or equal to 0.43 µm?","0.16 µm for space < 0.43 µm, and 0.08 µm for space ≥ 0.43 µm.",drm_07_09:17_Nplus_44:NP.3,"Section 7.8 Nplus -- table ""Nplus RULES""
+Layer: NP = Nplus Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule NP.3a: Space to PCOMP for PCOMP: (1) Inside Nwell (2) Outside LVPWELL but inside DNWELL. LAYOUT RULE: 0.16
+Rule NP.3b: Space to PCOMP: For Inside DNWELL, inside LVPWELL: I) For PCOMP overlap by LVPWELL < 0.43μm II) For PCOMP overlap by LVPWELL >= 0.43μm. LAYOUT RULE: 0.16 0.08
+Rule NP.3c: Space to PCOMP: For Outside DNWELL: I) For PCOMP space to Nwell < 0.43μm II) For PCOMP space to Nwell >= 0.43μm. LAYOUT RULE: 0.16 0.08
+Rule NP.3d: Min/max space to a butted PCOMP. LAYOUT RULE: 0
+Rule NP.3e: Space to related PCOMP edge adjacent to a butting edge. LAYOUT RULE: 0",,
+"In Section 7.8 Nplus, rule NP.11, what is the minimum allowed distance when butting Nplus and PCOMP near an Nwell edge for an outside DNWELL case?",0.43 µm.,drm_07_09:17_Nplus_44:NP.11,"Section 7.8 Nplus -- table ""Nplus RULES""
+Layer: NP = Nplus Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule NP.11: Butting Nplus and PCOMP is forbidden within 0.43μm of Nwell edge (for outside DNWELL) and of LVPWELL edge (for inside DNWELL case).",,
+"In Section 7.8 Nplus, rule NP.11, what is the minimum allowed distance when butting Nplus and PCOMP near an LVPWELL edge for an inside DNWELL case?",0.43 µm.,drm_07_09:17_Nplus_44:NP.11,"Section 7.8 Nplus -- table ""Nplus RULES""
+Layer: NP = Nplus Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule NP.11: Butting Nplus and PCOMP is forbidden within 0.43μm of Nwell edge (for outside DNWELL) and of LVPWELL edge (for inside DNWELL case).",,
+Which layer does rule NP.11 in Section 7.8 Nplus apply to?,"The NP layer, which is the Nplus implant.",drm_07_09:17_Nplus_44:NP.11,"Section 7.8 Nplus -- table ""Nplus RULES""
+Layer: NP = Nplus Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule NP.11: Butting Nplus and PCOMP is forbidden within 0.43μm of Nwell edge (for outside DNWELL) and of LVPWELL edge (for inside DNWELL case).",,
+"In Section 7.11 ESD Implant, rule ESD.10, what is the specified layout rule value for LVS_IO?",The layout rule value is 0 µm.,drm_07_12:20_ESD_Implant_54:ESD.10,"Section 7.11 ESD Implant -- table ""ESD RULES""
+Layer: ESD = ESD Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule ESD.10: LVS_IO shall be drawn covering I/O MOS active area by minimum overlap. LAYOUT RULE: 0",,
+"According to Section 7.11 ESD Implant, rule ESD.10, what is the minimum overlap required for LVS_IO covering the I/O MOS active area?",The minimum overlap required is 0 µm.,drm_07_12:20_ESD_Implant_54:ESD.10,"Section 7.11 ESD Implant -- table ""ESD RULES""
+Layer: ESD = ESD Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule ESD.10: LVS_IO shall be drawn covering I/O MOS active area by minimum overlap. LAYOUT RULE: 0",,
+Which layer does rule ESD.10 belong to in Section 7.11 ESD Implant?,It belongs to the ESD layer (ESD Implant).,drm_07_12:20_ESD_Implant_54:ESD.10,"Section 7.11 ESD Implant -- table ""ESD RULES""
+Layer: ESD = ESD Implant
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule ESD.10: LVS_IO shall be drawn covering I/O MOS active area by minimum overlap. LAYOUT RULE: 0",,
+"In Section 9.2 Bond Pad Guidelines, rule PAD.18 for the Pad layer, what is the pad opening space to the active circuit Poly2 for a wedge type wire bond (without CUP)?",The required pad opening space is 15 µm.,drm_09_2:29_BondPad2_70:PAD.18,"Section 9.2 Bond Pad Guidelines -- table ""Bond Pad Guidelines""
+Layer: Pad
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule PAD.18: Pad opening space to active circuit Poly2. Wedge type Wire bond (without CUP): 15; Ball type Wire bond (with CUP): NA; Gold bump: NA",,
+"In Section 9.2 Bond Pad Guidelines, rule PAD.18 for the Pad layer, what is the pad opening space to the active circuit Poly2 for a ball type wire bond (with CUP)?",The rule specifies NA (not applicable) for ball type wire bond.,drm_09_2:29_BondPad2_70:PAD.18,"Section 9.2 Bond Pad Guidelines -- table ""Bond Pad Guidelines""
+Layer: Pad
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule PAD.18: Pad opening space to active circuit Poly2. Wedge type Wire bond (without CUP): 15; Ball type Wire bond (with CUP): NA; Gold bump: NA",,
+"In Section 9.2 Bond Pad Guidelines, rule PAD.18 for the Pad layer, what is the pad opening space to the active circuit Poly2 for a gold bump?",The rule specifies NA (not applicable) for gold bump.,drm_09_2:29_BondPad2_70:PAD.18,"Section 9.2 Bond Pad Guidelines -- table ""Bond Pad Guidelines""
+Layer: Pad
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule PAD.18: Pad opening space to active circuit Poly2. Wedge type Wire bond (without CUP): 15; Ball type Wire bond (with CUP): NA; Gold bump: NA",,
+"In Section 9.3, rule CUP.7d, what is the minimum via space in via arrays for a ball type wire bond?",0.3 µm.,drm_09_3:30_CUP_73:CUP.7,"Section 9.3 Circuit-Under-Pad (CUP) Rules -- table ""CUP Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule CUP.7: a) Guideline: Metals underneath pad shall be in the form of stripes which Should be aligned parallel to the expected current flow during normal operation and ESD condition. Refer Fig.CUP7(a)
+  b) Guideline*: If orthogonal current flow is required crosshatched Metal grids with similar line and space may be used. Refer Fig.CUP7(b)
+  c) Vias shall be in the form of cluster or arrays (<=3x3). Sea of Via (>3x3 array) is not allowed. Refer Fig.CUP7(c)
+  d) Min via space in via arrays. Ball type Wire bond: 0.3; Solder bump/Gold bump: NA
+  e) Min space between via arrays. Ball type Wire bond: 0.5; Solder bump/Gold bump: NA
+  f) Guideline: Individual top vias (Space = 1.3um) may be used under pad open area. Refer Fig.CUP7(f)",,
+"According to Section 9.3, rule CUP.7e, what is the minimum space between via arrays for a ball type wire bond?",0.5 µm.,drm_09_3:30_CUP_73:CUP.7,"Section 9.3 Circuit-Under-Pad (CUP) Rules -- table ""CUP Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule CUP.7: a) Guideline: Metals underneath pad shall be in the form of stripes which Should be aligned parallel to the expected current flow during normal operation and ESD condition. Refer Fig.CUP7(a)
+  b) Guideline*: If orthogonal current flow is required crosshatched Metal grids with similar line and space may be used. Refer Fig.CUP7(b)
+  c) Vias shall be in the form of cluster or arrays (<=3x3). Sea of Via (>3x3 array) is not allowed. Refer Fig.CUP7(c)
+  d) Min via space in via arrays. Ball type Wire bond: 0.3; Solder bump/Gold bump: NA
+  e) Min space between via arrays. Ball type Wire bond: 0.5; Solder bump/Gold bump: NA
+  f) Guideline: Individual top vias (Space = 1.3um) may be used under pad open area. Refer Fig.CUP7(f)",,
+"Under Section 9.3, rule CUP.7c, what is the maximum allowed size of a via array and what is prohibited?",Via arrays may be up to 3x3; a sea of via larger than 3x3 is not allowed.,drm_09_3:30_CUP_73:CUP.7,"Section 9.3 Circuit-Under-Pad (CUP) Rules -- table ""CUP Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule CUP.7: a) Guideline: Metals underneath pad shall be in the form of stripes which Should be aligned parallel to the expected current flow during normal operation and ESD condition. Refer Fig.CUP7(a)
+  b) Guideline*: If orthogonal current flow is required crosshatched Metal grids with similar line and space may be used. Refer Fig.CUP7(b)
+  c) Vias shall be in the form of cluster or arrays (<=3x3). Sea of Via (>3x3 array) is not allowed. Refer Fig.CUP7(c)
+  d) Min via space in via arrays. Ball type Wire bond: 0.3; Solder bump/Gold bump: NA
+  e) Min space between via arrays. Ball type Wire bond: 0.5; Solder bump/Gold bump: NA
+  f) Guideline: Individual top vias (Space = 1.3um) may be used under pad open area. Refer Fig.CUP7(f)",,
+"According to Section 9.4.3 Solder Bump Pad design guidelines, what is the required spacing from the edge of a top via to the edge of the UBM opening as defined by rule TM.8?",The required spacing is 2 µm.,drm_09_4_3:31_Top_Metal_76:TM.8,"Section 9.4.3 Solder Bump Pad design guidelines -- table ""Top Metal (Al)""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule TM.8: Space from edge of top via to the edge of UBM opening. LAYOUT RULE: 2",,
+What does rule TM.8 in the Top Metal (Al) table of Section 9.4.3 specify?,Rule TM.8 specifies the space from the edge of a top via to the edge of the UBM opening.,drm_09_4_3:31_Top_Metal_76:TM.8,"Section 9.4.3 Solder Bump Pad design guidelines -- table ""Top Metal (Al)""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule TM.8: Space from edge of top via to the edge of UBM opening. LAYOUT RULE: 2",,
+"In the Top Metal (Al) table of Section 9.4.3, what units are used for all dimensions unless otherwise stated?",All dimensions are in µm.,drm_09_4_3:31_Top_Metal_76:TM.8,"Section 9.4.3 Solder Bump Pad design guidelines -- table ""Top Metal (Al)""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule TM.8: Space from edge of top via to the edge of UBM opening. LAYOUT RULE: 2",,
+"According to rule PRES.4 in Section 10.1 P+ Poly Resistor (PRES), what is the minimum required spacing between a Poly2 resistor and an unrelated Poly2?",The minimum spacing is 0.6 µm.,drm_10_01:33_ANALOG_DEVICE1_80:PRES.4,"Section 10.1 P+ Poly Resistor (PRES) -- table ""PRES""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule PRES.4: Minimum space from Poly2 resistor to unrelated Poly2. Rule: 0.6",,
+"In the GF180MCU design rule manual, what unit is used for the spacing value specified in rule PRES.4?",The spacing value is expressed in micrometers (µm).,drm_10_01:33_ANALOG_DEVICE1_80:PRES.4,"Section 10.1 P+ Poly Resistor (PRES) -- table ""PRES""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule PRES.4: Minimum space from Poly2 resistor to unrelated Poly2. Rule: 0.6",,
+Which table in Section 10.1 contains rule PRES.4 for the P+ Poly Resistor?,"Rule PRES.4 is listed in the ""PRES"" table.",drm_10_01:33_ANALOG_DEVICE1_80:PRES.4,"Section 10.1 P+ Poly Resistor (PRES) -- table ""PRES""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule PRES.4: Minimum space from Poly2 resistor to unrelated Poly2. Rule: 0.6",,
+"According to rule MDP.8 in Section 10.12.2 (10V LDPMOS rules), what is the minimum required spacing between the LDMOS_XTOR (GDS#226) layer and the NCOMP (Nplus and COMP) layer outside LDMOS_XTOR?",The minimum spacing is 1.5 µm.,drm_10_12_2:44_LDPMOS_117_2:MDP.8,"Section 10.12.2 10V LDPMOS rules -- table ""LDPMOS rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule MDP.8: Minimum LDMOS_XTOR (GDS#226) layer space to NCOMP (Nplus AND COMP) outside LDMOS_XTOR (GDS#226). Layout Rule: 1.5",,
+Which layers are referenced in rule MDP.8 of the 10V LDPMOS rules (Section 10.12.2)?,Rule MDP.8 applies to the LDMOS_XTOR (GDS#226) layer and the NCOMP layer (Nplus and COMP).,drm_10_12_2:44_LDPMOS_117_2:MDP.8,"Section 10.12.2 10V LDPMOS rules -- table ""LDPMOS rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule MDP.8: Minimum LDMOS_XTOR (GDS#226) layer space to NCOMP (Nplus AND COMP) outside LDMOS_XTOR (GDS#226). Layout Rule: 1.5",,
+"In the 10V LDPMOS rules (Section 10.12.2), what is the numeric value of the layout rule for rule MDP.8 and what unit is it expressed in?",The layout rule value is 1.5 µm.,drm_10_12_2:44_LDPMOS_117_2:MDP.8,"Section 10.12.2 10V LDPMOS rules -- table ""LDPMOS rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule MDP.8: Minimum LDMOS_XTOR (GDS#226) layer space to NCOMP (Nplus AND COMP) outside LDMOS_XTOR (GDS#226). Layout Rule: 1.5",,
+"According to rule S.DF.16_MV in Section 11.1 5V SRAM, what is the minimum spacing required between Nwell (outside DNWELL) and NCOMP (outside Nwell and DNWELL) for a 5V layout?",The minimum spacing is 0.45 µm.,drm_11_1:48_SRAM1_126:S.DF.16,"Section 11.1 5V SRAM -- table ""SRAM RULES""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule S.DF.16_MV: Min. space from (Nwell outside DNWELL) to (NCOMP outside Nwell and DNWELL). LAYOUT RULE (5V): 0.45",,
+"In the 5V SRAM rules of Section 11.1, rule S.DF.16_MV defines a minimum space between which layers?",It defines a minimum space between Nwell (outside DNWELL) and NCOMP (outside Nwell and DNWELL).,drm_11_1:48_SRAM1_126:S.DF.16,"Section 11.1 5V SRAM -- table ""SRAM RULES""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule S.DF.16_MV: Min. space from (Nwell outside DNWELL) to (NCOMP outside Nwell and DNWELL). LAYOUT RULE (5V): 0.45",,
+What voltage condition does the layout rule value of 0.45 in rule S.DF.16_MV apply to?,The 0.45 µm spacing applies to the 5V condition.,drm_11_1:48_SRAM1_126:S.DF.16,"Section 11.1 5V SRAM -- table ""SRAM RULES""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule S.DF.16_MV: Min. space from (Nwell outside DNWELL) to (NCOMP outside Nwell and DNWELL). LAYOUT RULE (5V): 0.45",,
+"In Section 12.4, rule GR.2, what is the minimum required space between the guard ring (GUARD_RING_MK) and the prime die COMP layer for solder bump cases?",The minimum required space is 10 µm.,drm_12_4:50_GUARD_RING_MK_134:GR.2,"Section 12.4 Guard Ring design rule check -- table """"
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule GR.2: Min GUARD_RING_MK space to prime die COMP, NWELL, Poly2, Metal 1, 2, 3, 4, 5 and metal Top. Solder Bump: 10; Other Cases: 10",,
+"According to rule GR.2, what is the minimum required space between GUARD_RING_MK and Metal 4 for other (non‑solder bump) cases?",The minimum required space is 10 µm.,drm_12_4:50_GUARD_RING_MK_134:GR.2,"Section 12.4 Guard Ring design rule check -- table """"
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule GR.2: Min GUARD_RING_MK space to prime die COMP, NWELL, Poly2, Metal 1, 2, 3, 4, 5 and metal Top. Solder Bump: 10; Other Cases: 10",,
+What unit are the dimensions specified in for rule GR.2 in Section 12.4?,All dimensions are specified in micrometers (µm).,drm_12_4:50_GUARD_RING_MK_134:GR.2,"Section 12.4 Guard Ring design rule check -- table """"
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule GR.2: Min GUARD_RING_MK space to prime die COMP, NWELL, Poly2, Metal 1, 2, 3, 4, 5 and metal Top. Solder Bump: 10; Other Cases: 10",,
+"In Section 13.1, for the DCF-Dummy COMP Fill layer, what is the minimum space required from a dummy COMP in the prime die (including guard ring) to the scribe line according to rule DCF.7a*?",26 µm.,drm_13_1:51_Dummy_COMP_136:DCF.7,"Section 13.1 Design rules for Dummy COMP creation. -- table ""Dummy COMP rules""
+Layer: DCF-Dummy COMP Fill
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule DCF.7a*: Space from dummy COMP in prime die including guard ring to the scribe line. LAYOUT RULE: 26; For Drawing OR DRC Check: For DRC
+Rule DCF.7b*: Space from dummy COMP in frame to edge of frame (valid only for scribe lines). LAYOUT RULE: 6; For Drawing OR DRC Check: For DRC
+Rule DCF.7c*: Space from dummy COMP in frame to any frame cell except non-ET (valid only for scribe line structures). LAYOUT RULE: 10; For Drawing OR DRC Check: For Drawing
+Rule DCF.7d*: Space from dummy COMP in SLM Etest patterns or SLM reliability test patterns to the boundary of test patterns (valid only for scribe line Structures). LAYOUT RULE: 6; For Drawing OR DRC Check: For DRC",,
+"According to rule DCF.7b* in Section 13.1 for the DCF-Dummy COMP Fill layer, what is the required space from a dummy COMP in a frame to the edge of the frame (valid only for scribe lines)?",6 µm.,drm_13_1:51_Dummy_COMP_136:DCF.7,"Section 13.1 Design rules for Dummy COMP creation. -- table ""Dummy COMP rules""
+Layer: DCF-Dummy COMP Fill
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule DCF.7a*: Space from dummy COMP in prime die including guard ring to the scribe line. LAYOUT RULE: 26; For Drawing OR DRC Check: For DRC
+Rule DCF.7b*: Space from dummy COMP in frame to edge of frame (valid only for scribe lines). LAYOUT RULE: 6; For Drawing OR DRC Check: For DRC
+Rule DCF.7c*: Space from dummy COMP in frame to any frame cell except non-ET (valid only for scribe line structures). LAYOUT RULE: 10; For Drawing OR DRC Check: For Drawing
+Rule DCF.7d*: Space from dummy COMP in SLM Etest patterns or SLM reliability test patterns to the boundary of test patterns (valid only for scribe line Structures). LAYOUT RULE: 6; For Drawing OR DRC Check: For DRC",,
+"For the DCF-Dummy COMP Fill layer, what is the spacing requirement from a dummy COMP in a frame to any frame cell except non-ET (valid only for scribe line structures) as specified in rule DCF.7c* (Section 13.1)?",10 µm.,drm_13_1:51_Dummy_COMP_136:DCF.7,"Section 13.1 Design rules for Dummy COMP creation. -- table ""Dummy COMP rules""
+Layer: DCF-Dummy COMP Fill
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule DCF.7a*: Space from dummy COMP in prime die including guard ring to the scribe line. LAYOUT RULE: 26; For Drawing OR DRC Check: For DRC
+Rule DCF.7b*: Space from dummy COMP in frame to edge of frame (valid only for scribe lines). LAYOUT RULE: 6; For Drawing OR DRC Check: For DRC
+Rule DCF.7c*: Space from dummy COMP in frame to any frame cell except non-ET (valid only for scribe line structures). LAYOUT RULE: 10; For Drawing OR DRC Check: For Drawing
+Rule DCF.7d*: Space from dummy COMP in SLM Etest patterns or SLM reliability test patterns to the boundary of test patterns (valid only for scribe line Structures). LAYOUT RULE: 6; For Drawing OR DRC Check: For DRC",,
+"In Section 14.4.1, rule LVESD.6(b) for the 3.3V LV SAB MOSFET device, what is the minimum total finger width?",The minimum total finger width is 160 µm.,drm_14_4_1:57_LV_SAB_MOSFET_163:LVESD.6,"Section 14.4.1 Design Guidelines for 3.3V LV SAB MOSFET Device -- table ""3.3V LV SAB MOSFET Device Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule LVESD.6 (b): Min. total finger width. RULE: 160
+Rule LVESD.6 (c): Max. total finger width. RULE: 720",,
+"In Section 14.4.1, rule LVESD.6(c) for the 3.3V LV SAB MOSFET device, what is the maximum total finger width?",The maximum total finger width is 720 µm.,drm_14_4_1:57_LV_SAB_MOSFET_163:LVESD.6,"Section 14.4.1 Design Guidelines for 3.3V LV SAB MOSFET Device -- table ""3.3V LV SAB MOSFET Device Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule LVESD.6 (b): Min. total finger width. RULE: 160
+Rule LVESD.6 (c): Max. total finger width. RULE: 720",,
+"According to the excerpt, what unit is used for the dimensions in rule LVESD.6?",All dimensions are specified in µm.,drm_14_4_1:57_LV_SAB_MOSFET_163:LVESD.6,"Section 14.4.1 Design Guidelines for 3.3V LV SAB MOSFET Device -- table ""3.3V LV SAB MOSFET Device Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule LVESD.6 (b): Min. total finger width. RULE: 160
+Rule LVESD.6 (c): Max. total finger width. RULE: 720",,
+"According to Section 14.4.4 Design Guidelines for 5V/6V HV SAB PMOS Device, rule HVPESD.11, what is the required enclosure distance for the Source COMP by LVS_Source?",The required enclosure distance is 0 µm.,drm_14_4_4:59_HV2_SAB_MOSFET_170:HVPESD.11,"Section 14.4.4 Design Guidelines for 5V/6V HV SAB PMOS Device -- table ""5V/6V HV SAB PMOS Device Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule HVPESD.11: Source COMP must enclose by LVS_Source. RULE: 0",,
+"In Section 14.4.4, what unit are all dimensions expressed in unless otherwise stated?",All dimensions are expressed in µm.,drm_14_4_4:59_HV2_SAB_MOSFET_170:HVPESD.11,"Section 14.4.4 Design Guidelines for 5V/6V HV SAB PMOS Device -- table ""5V/6V HV SAB PMOS Device Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule HVPESD.11: Source COMP must enclose by LVS_Source. RULE: 0",,
+Which table in Section 14.4.4 contains rule HVPESD.11 for the 5V/6V HV SAB PMOS Device?,"The rule appears in the table ""5V/6V HV SAB PMOS Device Rules"".",drm_14_4_4:59_HV2_SAB_MOSFET_170:HVPESD.11,"Section 14.4.4 Design Guidelines for 5V/6V HV SAB PMOS Device -- table ""5V/6V HV SAB PMOS Device Rules""
+All dimensions are in µm unless otherwise stated (design manual section 3.1).
+Rule HVPESD.11: Source COMP must enclose by LVS_Source. RULE: 0",,
+"According to Section 14.6.2, rule 1, how far from a die corner must active circuitry be kept clear?",No active circuitry is allowed within 400 um of the die corner.,drm_14_6_2:text:0,"Section 14.6.2 Die Corners Guidelines
 
-2.1 This document covers rules from COMP layer to Passivation layer and scribe line layout. The reliability section provides layout guidelines for electromigration (EM), process-induced-damage (PID), latchup rules, ESD protection and stress migration. Device parameters, device models and process flow are available in separate documents.
+1. No active circuitry is allowed within 400 um of corner of die (see figure below for illustration).
 
-2.2 This document also provides information on drawn layer definition, generated layer rules and mask layer numbers.
+2. Within 400 um of the die corner must use 45-degree turn away direction for both metal line and slot.
 
-2.3 The dimensions stated in this document refer to the minimum allowed geometry or the window of allowed geometry. Deviations from these rules have to be approved by GlobalFoundries.
+3. Minimum metal to die corner spacing is 300 um.",,
+"According to Section 14.6.2, rule 2, what routing direction must be used for metal lines and slots within 400 um of a die corner?","Within 400 um of the die corner, metal lines and slots must use a 45-degree turn away direction.",drm_14_6_2:text:0,"Section 14.6.2 Die Corners Guidelines
 
-2.4 Refer to YI-000-XX010 for the terminology used in GlobalFoundries design rule specifications.
+1. No active circuitry is allowed within 400 um of corner of die (see figure below for illustration).
 
-2.5 Two terms used in this document have the following specific meaning:
+2. Within 400 um of the die corner must use 45-degree turn away direction for both metal line and slot.
 
-- Design Rules (“Rules” or “Layout Rules”) specify layout dimensions that meet both our Process and Electrical Parameter Specifications. As such, rules are implemented in our Design Rule Checker (DRC) runsets. Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008) procedure, the design must pass all DRC tests. Rule violations are required to complete Design Rule Waiver Request Procedure (CX-020) before design is accepted for tapeout.",,
-Section 2.0 Scope: Where can the terminology used in GlobalFoundries design rule specifications be found?,The terminology is defined in document YI-000-XX010.,drm_02:text:0,"Section 2.0 Scope
+3. Minimum metal to die corner spacing is 300 um.",,
+"According to Section 14.6.2, rule 3, what is the minimum required spacing between metal and a die corner?",The minimum metal to die corner spacing is 300 um.,drm_14_6_2:text:0,"Section 14.6.2 Die Corners Guidelines
 
-2.1 This document covers rules from COMP layer to Passivation layer and scribe line layout. The reliability section provides layout guidelines for electromigration (EM), process-induced-damage (PID), latchup rules, ESD protection and stress migration. Device parameters, device models and process flow are available in separate documents.
+1. No active circuitry is allowed within 400 um of corner of die (see figure below for illustration).
 
-2.2 This document also provides information on drawn layer definition, generated layer rules and mask layer numbers.
+2. Within 400 um of the die corner must use 45-degree turn away direction for both metal line and slot.
 
-2.3 The dimensions stated in this document refer to the minimum allowed geometry or the window of allowed geometry. Deviations from these rules have to be approved by GlobalFoundries.
-
-2.4 Refer to YI-000-XX010 for the terminology used in GlobalFoundries design rule specifications.
-
-2.5 Two terms used in this document have the following specific meaning:
-
-- Design Rules (“Rules” or “Layout Rules”) specify layout dimensions that meet both our Process and Electrical Parameter Specifications. As such, rules are implemented in our Design Rule Checker (DRC) runsets. Prior to design data submission using GlobalFoundries Foundry Service Request Specification (CX-008) procedure, the design must pass all DRC tests. Rule violations are required to complete Design Rule Waiver Request Procedure (CX-020) before design is accepted for tapeout.",,
+3. Minimum metal to die corner spacing is 300 um.",,
